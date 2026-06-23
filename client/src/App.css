@@ -1,0 +1,355 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f8f9fb;
+  color: #1f2937;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: #14213d;
+  color: white;
+}
+
+.navbar .brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+}
+
+.navbar .brand span {
+  color: #fca311;
+}
+
+.navbar .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar .nav-links a {
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.navbar button {
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  color: #e5e7eb;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 24px 80px;
+  background: linear-gradient(135deg, #14213d, #1d2d50);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.3rem;
+  margin-bottom: 16px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 28px;
+  color: #cbd5e1;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #fca311;
+  color: #14213d;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  text-align: center;
+}
+
+.section-alt {
+  background: #eef1f8;
+}
+
+.section h2 {
+  margin-bottom: 28px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.service-card {
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h3 {
+  margin: 0 0 8px;
+  color: #14213d;
+}
+
+.service-card p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.see-all-link {
+  display: inline-block;
+  margin-top: 24px;
+  color: #14213d;
+  font-weight: 600;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.testimonial-card {
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.testimonial-card .quote {
+  font-style: italic;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.testimonial-author strong {
+  display: block;
+  color: #14213d;
+}
+
+.testimonial-author span {
+  font-size: 12px;
+  color: #888;
+}
+
+.page-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 24px;
+}
+
+.page-section h1 {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 28px;
+}
+
+.cta-banner {
+  text-align: center;
+  background: #14213d;
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+  margin-top: 40px;
+}
+
+.cta-banner p {
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.inquiry-form {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.inquiry-form input,
+.inquiry-form select,
+.inquiry-form textarea {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.inquiry-form button {
+  background: #14213d;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.message.error {
+  color: #d32f2f;
+  font-size: 13px;
+}
+
+.auth-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+}
+
+.auth-form {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  width: 320px;
+  text-align: center;
+}
+
+.auth-form h1 {
+  margin: 0 0 20px;
+  color: #14213d;
+  font-size: 20px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.auth-form button {
+  width: 100%;
+  padding: 10px;
+  background: #14213d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.admin-tabs button {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.admin-tabs button.active {
+  background: #14213d;
+  color: white;
+  border-color: #14213d;
+}
+
+.service-form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.service-form input {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.service-form button {
+  padding: 8px 16px;
+  background: #14213d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+  vertical-align: top;
+}
+
+th {
+  background: #f0f2f5;
+  color: #555;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+.message-cell {
+  max-width: 240px;
+}
+
+td button,
+td select {
+  padding: 4px 10px;
+  margin-right: 6px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #f9f9f9;
+  cursor: pointer;
+  font-size: 12px;
+}
